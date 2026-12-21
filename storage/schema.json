@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "tables": {
+    "entries": {
+      "fields": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "wallet",
+          "type": "string"
+        },
+        {
+          "name": "parent",
+          "type": "string"
+        },
+        {
+          "name": "data_json",
+          "type": "string"
+        },
+        {
+          "name": "active",
+          "type": "boolean"
+        },
+        {
+          "name": "title",
+          "type": "string"
+        }
+      ]
+    },
+    "orders": {
+      "fields": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "wallet",
+          "type": "string"
+        },
+        {
+          "name": "parent",
+          "type": "string"
+        },
+        {
+          "name": "data_json",
+          "type": "string"
+        },
+        {
+          "name": "request",
+          "type": "string"
+        },
+        {
+          "name": "created",
+          "type": "integer"
+        }
+      ]
+    },
+    "shops": {
+      "fields": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "wallet",
+          "type": "string"
+        },
+        {
+          "name": "parent",
+          "type": "string"
+        },
+        {
+          "name": "data_json",
+          "type": "string"
+        }
+      ]
+    }
+  }
+}
